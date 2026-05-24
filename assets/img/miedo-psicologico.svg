@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1c1b1a"/>
+      <stop offset="1" stop-color="#514033"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.14"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1200" height="760" fill="url(#g)"/>
+  <rect width="1200" height="760" filter="url(#grain)" opacity="0.45"/>
+  <circle cx="170" cy="150" r="76" fill="#7b8fa1" opacity="0.16"/>
+  <circle cx="1010" cy="600" r="110" fill="#7b8fa1" opacity="0.13"/>
+  <text x="96" y="210" font-family="Georgia, serif" font-size="72" fill="#fff9ef" font-weight="700">Miedo psicológico</text>
+  <text x="100" y="278" font-family="Arial, sans-serif" font-size="30" fill="#e7d7c0">Una premisa narrativa oscura</text>
+  <text x="875" y="360" font-family="Georgia, serif" font-size="180" fill="#7b8fa1" opacity="0.72">☂</text>
+  <path d="M100 555 C220 500, 350 610, 500 540 S790 470, 1020 545" stroke="#fff9ef" stroke-width="5" fill="none" opacity="0.42"/>
+  <rect x="96" y="600" width="320" height="12" rx="6" fill="#7b8fa1" opacity="0.9"/>
+</svg>
